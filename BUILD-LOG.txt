@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'CA56528.upper_by_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.upper_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.sharp_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.least_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.motion_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.sharp_all_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.density_upper_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.density_sharp_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+All four headline declarations passed the axiom audit.
+
+real	0m8.291s
+user	0m12.807s
+sys	0m1.515s
+Independent diagnostic passed: 16,382 periodic configurations (N=1..13).
