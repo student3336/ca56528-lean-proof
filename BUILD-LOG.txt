@@ -7,9 +7,9 @@ Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 'CA56528.sharp_all_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CA56528.density_upper_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CA56528.density_sharp_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
-All four headline declarations passed the axiom audit.
-
-real	0m8.291s
-user	0m12.807s
-sys	0m1.515s
-Independent diagnostic passed: 16,382 periodic configurations (N=1..13).
+'CA56528.raw_orbit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.barrier_growth_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.onCycle_iff_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CA56528.raw_onCycle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+All eight headline declarations passed the axiom audit.
+8,190 initial configurations; 196,608 time-state checks passed.
